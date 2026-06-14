@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari SF90 XX Stradale — The Ultimate Hybrid Hypercar</title>
+    <meta name="description" content="Discover the Ferrari SF90 XX Stradale — the first road-legal XX car. 1,030 CV of raw hybrid power, radical aerodynamics, and track-bred DNA for the road.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <svg class="ferrari-shield" viewBox="0 0 80 100" width="60" height="75">
+                    <path d="M40 5 L75 25 L75 70 Q75 90 40 95 Q5 90 5 70 L5 25 Z" fill="none" stroke="#DC143C" stroke-width="2.5"/>
+                    <text x="40" y="58" text-anchor="middle" fill="#DC143C" font-family="Outfit" font-size="16" font-weight="800">SF90</text>
+                    <text x="40" y="75" text-anchor="middle" fill="#FFD700" font-family="Outfit" font-size="10" font-weight="600">XX</text>
+                </svg>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+            <p class="loader-text">LOADING EXPERIENCE</p>
+        </div>
+    </div>
+
+    <!-- Cursor follower -->
+    <div id="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-ferrari">FERRARI</span>
+                <span class="logo-model">SF90 XX STRADALE</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+                <a href="#overview" class="nav-link" data-section="overview">Overview</a>
+                <a href="#history" class="nav-link" data-section="history">Heritage</a>
+                <a href="#specs" class="nav-link" data-section="specs">Specifications</a>
+                <a href="#design" class="nav-link" data-section="design">Design</a>
+                <a href="#performance" class="nav-link" data-section="performance">Performance</a>
+                <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-links">
+            <a href="#hero" class="mobile-nav-link">Home</a>
+            <a href="#overview" class="mobile-nav-link">Overview</a>
+            <a href="#history" class="mobile-nav-link">Heritage</a>
+            <a href="#specs" class="mobile-nav-link">Specifications</a>
+            <a href="#design" class="mobile-nav-link">Design</a>
+            <a href="#performance" class="mobile-nav-link">Performance</a>
+            <a href="#gallery" class="mobile-nav-link">Gallery</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline id="heroVideo">
+                <source src="ferrari 1.mp4" type="video/mp4">
+            </video>
+            <div class="hero-video-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">XX PROGRAMME</div>
+            <h1 class="hero-title animate-on-scroll">
+                <span class="title-line">SF90 XX</span>
+                <span class="title-line title-accent">STRADALE</span>
+            </h1>
+            <p class="hero-subtitle animate-on-scroll">The first road-legal car in Ferrari's prestigious XX programme. 1,030 CV of pure hybrid power.</p>
+            <div class="hero-cta animate-on-scroll">
+                <a href="#overview" class="btn btn-primary">Discover More</a>
+                <a href="#specs" class="btn btn-outline">View Specs</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>SCROLL</span>
+        </div>
+        <div class="hero-stats">
+            <div class="hero-stat animate-on-scroll">
+                <span class="stat-value" data-count="1030">0</span>
+                <span class="stat-unit">CV</span>
+                <span class="stat-label">Combined Power</span>
+            </div>
+            <div class="hero-stat animate-on-scroll">
+                <span class="stat-value" data-count="2.3" data-decimal="true">0</span>
+                <span class="stat-unit">SEC</span>
+                <span class="stat-label">0-100 km/h</span>
+            </div>
+            <div class="hero-stat animate-on-scroll">
+                <span class="stat-value" data-count="320">0</span>
+                <span class="stat-unit">KM/H</span>
+                <span class="stat-label">Top Speed</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section overview-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">01 — OVERVIEW</span>
+                <h2 class="section-title">Beyond <span class="text-accent">Boundaries</span></h2>
+            </div>
+            <div class="overview-grid">
+                <div class="overview-text animate-on-scroll">
+                    <p class="overview-lead">The SF90 XX Stradale rewrites the rules of what a road car can achieve, bringing Ferrari's legendary XX programme to the street for the very first time.</p>
+                    <p>Born from Ferrari's relentless pursuit of performance excellence, the SF90 XX Stradale combines a 4.0-litre twin-turbocharged V8 engine with three electric motors to produce an astonishing 1,030 CV. Every component has been refined, every surface sculpted with purpose — this is automotive engineering elevated to an art form.</p>
+                    <p>Limited to just 799 units worldwide, each SF90 XX Stradale is a masterpiece of exclusivity, reserved for those who demand the absolute pinnacle of automotive performance.</p>
+                </div>
+                <div class="overview-image animate-on-scroll">
+                    <div class="image-reveal">
+                        <img src="assets/images/ferrari-hero.png" alt="Ferrari SF90 XX Stradale side profile" loading="lazy">
+                    </div>
+                </div>
+            </div>
+            <div class="overview-features">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48"><path d="M24 4L6 14v20l18 10 18-10V14L24 4zm0 4.5l14 8v16l-14 8-14-8v-16l14-8z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="4" fill="currentColor"/></svg>
+                    </div>
+                    <h3>Hybrid Powertrain</h3>
+                    <p>4.0L Twin-Turbo V8 + 3 Electric Motors delivering unprecedented power with intelligent energy management.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48"><path d="M4 36h40M8 28h32M12 20h24M16 12h16" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Radical Aerodynamics</h3>
+                    <p>Fixed rear wing generates 2x the downforce of the standard SF90, a first for modern road-legal Ferrari.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M24 8v16l10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Fiorano Record</h3>
+                    <p>1:17.309 — the fastest lap time ever recorded by a homologated road car at the Fiorano circuit.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48"><path d="M24 4v40M4 24h40M10 10l28 28M38 10L10 38" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>799 Units Only</h3>
+                    <p>Extreme exclusivity — all 799 Stradale units sold out upon announcement, a testament to its desirability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History / Heritage Section -->
+    <section id="history" class="section history-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">02 — HERITAGE</span>
+                <h2 class="section-title">The XX <span class="text-accent">Legacy</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item animate-on-scroll" data-year="2005">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2005</span>
+                        <h3>FXX — The Birth of XX</h3>
+                        <p>Ferrari launched the XX Programme with the FXX, based on the Enzo. Designed exclusively for track use, it provided an elite group of clients access to experimental technologies and performance beyond what any road car could offer. The programme bridged the gap between road car and Formula 1 engineering.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll" data-year="2015">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2015</span>
+                        <h3>FXX K — Hybrid Evolution</h3>
+                        <p>Based on the LaFerrari, the FXX K brought hybrid technology to the XX Programme. With the KERS system from F1 and 1,050 CV of combined power, it represented the cutting edge of Ferrari's hybrid engineering — all confined exclusively to the circuit.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll" data-year="2018">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2018</span>
+                        <h3>FXX K Evo — Aerodynamic Mastery</h3>
+                        <p>The FXX K Evo pushed aerodynamic boundaries further with advanced appendages derived from F1 and GT racing. It served as the definitive track-only laboratory, refining technologies that would eventually pave the way for a revolution in the programme.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll highlight" data-year="2023">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2023</span>
+                        <h3>SF90 XX Stradale — XX Meets the Road</h3>
+                        <p>For the first time in Ferrari history, the XX philosophy escapes the circuit. Unveiled at Fiorano in June 2023, the SF90 XX Stradale is the first road-homologated car in the XX Programme. It combines 1,030 CV of hybrid power with radical aerodynamics — including the first fixed rear wing on a road-going Ferrari since the F50 — setting a new Fiorano lap record of 1:17.309.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="history-video-section animate-on-scroll">
+            <div class="video-showcase">
+                <video autoplay muted loop playsinline>
+                    <source src="ferrari 2.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay-text">
+                    <span class="video-tag">THE XX EXPERIENCE</span>
+                    <h3>Where Track DNA Meets the Open Road</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specifications Section -->
+    <section id="specs" class="section specs-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">03 — SPECIFICATIONS</span>
+                <h2 class="section-title">Technical <span class="text-accent">Excellence</span></h2>
+            </div>
+            <div class="specs-showcase">
+                <div class="specs-image animate-on-scroll">
+                    <img src="assets/images/ferrari-engine.png" alt="Ferrari SF90 XX Stradale Engine" loading="lazy">
+                </div>
+                <div class="specs-grid">
+                    <div class="spec-card animate-on-scroll">
+                        <div class="spec-category">POWERTRAIN</div>
+                        <div class="spec-item">
+                            <span class="spec-label">Engine</span>
+                            <span class="spec-value">4.0L Twin-Turbo V8</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Electric Motors</span>
+                            <span class="spec-value">3 (2 Front, 1 Rear)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Combined Power</span>
+                            <span class="spec-value">1,030 CV (1,016 HP)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">System Type</span>
+                            <span class="spec-value">Plug-in Hybrid (PHEV)</span>
+                        </div>
+                    </div>
+                    <div class="spec-card animate-on-scroll">
+                        <div class="spec-category">PERFORMANCE</div>
+                        <div class="spec-item">
+                            <span class="spec-label">0-100 km/h</span>
+                            <span class="spec-value">2.3 seconds</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">0-200 km/h</span>
+                            <span class="spec-value">6.5 seconds</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Top Speed</span>
+                            <span class="spec-value">320 km/h (199 mph)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Fiorano Lap</span>
+                            <span class="spec-value">1:17.309</span>
+                        </div>
+                    </div>
+                    <div class="spec-card animate-on-scroll">
+                        <div class="spec-category">CHASSIS & BODY</div>
+                        <div class="spec-item">
+                            <span class="spec-label">Dry Weight</span>
+                            <span class="spec-value">1,560 kg</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Transmission</span>
+                            <span class="spec-value">8-Speed F1 DCT</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Rear Wing</span>
+                            <span class="spec-value">Fixed (First since F50)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Downforce</span>
+                            <span class="spec-value">2x vs Standard SF90</span>
+                        </div>
+                    </div>
+                    <div class="spec-card animate-on-scroll">
+                        <div class="spec-category">EXCLUSIVITY</div>
+                        <div class="spec-item">
+                            <span class="spec-label">Stradale Units</span>
+                            <span class="spec-value">799</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Spider Units</span>
+                            <span class="spec-value">599</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Unveiled</span>
+                            <span class="spec-value">June 2023, Fiorano</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Status</span>
+                            <span class="spec-value">Sold Out</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Section -->
+    <section id="design" class="section design-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">04 — DESIGN</span>
+                <h2 class="section-title">Form Follows <span class="text-accent">Force</span></h2>
+            </div>
+            <div class="design-showcase">
+                <div class="design-item animate-on-scroll">
+                    <div class="design-image">
+                        <img src="assets/images/ferrari-rear.png" alt="Ferrari SF90 XX Stradale rear wing" loading="lazy">
+                    </div>
+                    <div class="design-info">
+                        <h3>The Iconic Rear Wing</h3>
+                        <p>The fixed rear wing is the most distinctive element of the SF90 XX Stradale — the first on a road-going Ferrari since the legendary F50. It generates double the maximum downforce of the standard SF90, providing extraordinary grip and stability at high speeds. Every curve and angle serves an aerodynamic purpose, channelling airflow with surgical precision.</p>
+                    </div>
+                </div>
+                <div class="design-item reverse animate-on-scroll">
+                    <div class="design-image">
+                        <img src="assets/images/ferrari-interior.png" alt="Ferrari SF90 XX Stradale interior cockpit" loading="lazy">
+                    </div>
+                    <div class="design-info">
+                        <h3>Racing Cockpit</h3>
+                        <p>Step inside and you enter a world where carbon fibre is the dominant material. The steering wheel, derived from Ferrari's Corse Clienti racing programme, features integrated LED shift lights and touch-sensitive controls. Every surface has been stripped of excess to save weight, yet the cabin retains the luxurious DNA that defines every Ferrari.</p>
+                    </div>
+                </div>
+                <div class="design-item animate-on-scroll">
+                    <div class="design-image">
+                        <img src="assets/images/ferrari-track.png" alt="Ferrari SF90 XX Stradale on track" loading="lazy">
+                    </div>
+                    <div class="design-info">
+                        <h3>Aerodynamic Sculpture</h3>
+                        <p>The entire body of the SF90 XX Stradale is an aerodynamic laboratory. Redesigned front splitter, resculpted flanks with enhanced air intakes, and the aggressive rear diffuser all work in concert to deliver unprecedented levels of downforce. The result is a car that looks as fast as it drives — every surface tells a story of airflow mastery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Section -->
+    <section id="performance" class="section performance-section">
+        <div class="performance-bg">
+            <img src="assets/images/ferrari-track.png" alt="" loading="lazy">
+        </div>
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">05 — PERFORMANCE</span>
+                <h2 class="section-title">Born to <span class="text-accent">Dominate</span></h2>
+            </div>
+            <div class="performance-content">
+                <div class="performance-text animate-on-scroll">
+                    <p class="performance-lead">The SF90 XX Stradale doesn't just break records — it redefines what's possible for a road-legal car.</p>
+                    <p>At Fiorano, Ferrari's legendary test circuit, the SF90 XX Stradale set a blistering lap time of <strong>1:17.309</strong> — the fastest ever recorded by a homologated road car. This astonishing feat is the culmination of every engineering innovation packed into this machine.</p>
+                    <p>The 8-speed F1 dual-clutch transmission, with shift logic borrowed from the Ferrari Daytona SP3, delivers instant gear changes. The three electric motors provide instantaneous torque at any engine speed, eliminating turbo lag and creating a seamless surge of acceleration that pins you to the seat with 1,030 CV of combined fury.</p>
+                </div>
+                <div class="performance-metrics animate-on-scroll">
+                    <div class="metric">
+                        <div class="metric-bar" data-width="100">
+                            <div class="metric-fill"></div>
+                        </div>
+                        <div class="metric-info">
+                            <span class="metric-label">Combined Power</span>
+                            <span class="metric-value">1,030 CV</span>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-bar" data-width="92">
+                            <div class="metric-fill"></div>
+                        </div>
+                        <div class="metric-info">
+                            <span class="metric-label">V8 Engine Power</span>
+                            <span class="metric-value">780 CV</span>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-bar" data-width="35">
+                            <div class="metric-fill"></div>
+                        </div>
+                        <div class="metric-info">
+                            <span class="metric-label">Electric Power</span>
+                            <span class="metric-value">250 CV</span>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-bar" data-width="88">
+                            <div class="metric-fill"></div>
+                        </div>
+                        <div class="metric-info">
+                            <span class="metric-label">Top Speed</span>
+                            <span class="metric-value">320 km/h</span>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-bar" data-width="95">
+                            <div class="metric-fill"></div>
+                        </div>
+                        <div class="metric-info">
+                            <span class="metric-label">Downforce Increase</span>
+                            <span class="metric-value">+100% vs SF90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">06 — GALLERY</span>
+                <h2 class="section-title">Every Angle, <span class="text-accent">A Masterpiece</span></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large animate-on-scroll" data-title="Side Profile">
+                    <img src="assets/images/ferrari-hero.png" alt="Ferrari SF90 XX Stradale side profile" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Side Profile</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-title="Rear Wing">
+                    <img src="assets/images/ferrari-rear.png" alt="Ferrari SF90 XX Stradale rear view" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Rear Wing</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-title="Interior">
+                    <img src="assets/images/ferrari-interior.png" alt="Ferrari SF90 XX Stradale interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Interior</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-title="Engine">
+                    <img src="assets/images/ferrari-engine.png" alt="Ferrari SF90 XX Stradale engine" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Engine</span>
+                    </div>
+                </div>
+                <div class="gallery-item large animate-on-scroll" data-title="On Track">
+                    <img src="assets/images/ferrari-track.png" alt="Ferrari SF90 XX Stradale on track" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>On Track</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+        <img id="lightboxImg" src="" alt="">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-ferrari">FERRARI</span>
+                    <span class="logo-model">SF90 XX STRADALE</span>
+                    <p class="footer-tagline">The first road-legal car in Ferrari's XX programme. Where track DNA meets the open road.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Explore</h4>
+                    <a href="#overview">Overview</a>
+                    <a href="#history">Heritage</a>
+                    <a href="#specs">Specifications</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Experience</h4>
+                    <a href="#design">Design</a>
+                    <a href="#performance">Performance</a>
+                    <a href="#gallery">Gallery</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ferrari S.p.A. All rights reserved. This is a concept landing page for educational purposes.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
